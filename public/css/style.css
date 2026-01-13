@@ -1,0 +1,96 @@
+/*GLOBAL STYLE*/
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    padding: 20px;
+    margin: 0;
+}
+
+/*CARD*/
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/*TABLE*/
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.table th, .table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+.table th {
+    background: #e2e8f0;
+}
+
+/*BUTTON*/
+.btn {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+}
+
+.btn-primary { background: #2563eb; }
+.btn-danger { background: #dc2626; }
+.btn-warning { background: #f59e0b; }
+
+/*RESEP DETAIL*/
+.resep-container h2 {
+    margin-top: 0;
+}
+
+.cara-masak-list li {
+    margin-bottom: 8px;
+}
+
+.table td.aksi, 
+.table th.aksi {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.hero-banjar {
+    background: url('/images/banjar.jpg') center/cover no-repeat;
+    height: 320px;
+    border-radius: 16px;
+    position: relative;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+
+.hero-overlay h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+.hero-overlay p {
+    max-width: 600px;
+    margin: 10px auto 0;
+}
+
+@media print {
+    .btn { display:none; }
+    body { background:white; }
+}
